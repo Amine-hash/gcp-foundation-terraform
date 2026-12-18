@@ -1,0 +1,12 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfvars
+!example.tfvars
+.terraform.tfstate.lock.info
+# Credentials: never commit
+*.json.key
+*credentials*.json
+.env
